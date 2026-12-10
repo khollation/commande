@@ -19,15 +19,15 @@ export const CATEGORIES = ["Boissons", "Snacks", "Formules"];
 // 0 = dimanche, 1 = lundi … 6 = samedi. Liste vide = fermé toute la journée.
 export const SCHEDULE = {
   0: [["20:00", "22:30"]],
-  1: [["17:30", "18:30"], ["19:00", "23:00"]],
-  2: [["17:30", "18:30"], ["19:00", "23:00"]],
-  3: [["17:30", "18:30"], ["19:00", "23:00"]],
-  4: [["17:30", "18:30"], ["19:00", "23:00"]],
-  5: [["17:30", "18:30"], ["19:00", "23:00"]],
+  1: [["17:30", "18:30"], ["19:00", "22:30"]],
+  2: [["17:30", "18:30"], ["19:00", "22:30"]],
+  3: [["17:30", "18:30"], ["19:00", "22:30"]],
+  4: [["17:30", "18:30"], ["19:00", "22:30"]],
+  5: [["17:30", "18:30"], ["19:00", "22:30"]],
   6: []
 };
-export const LAST_ORDER = "23:00";      // utilisée par « Ouvrir maintenant » dans l'admin
-export const LAST_DELIVERY = "23:30";   // heure de livraison maximale proposée aux clients
+export const LAST_ORDER = "22:30";      // utilisée par « Ouvrir maintenant » dans l'admin
+export const LAST_DELIVERY = "23:00";   // heure de livraison maximale proposée aux clients
 
 // ---------- Notifications sur ton téléphone (application ntfy) ----------
 // Sujet ntfy auquel ton téléphone est abonné. Chaque nouvelle commande y envoie une notification.
